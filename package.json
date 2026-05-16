@@ -16,7 +16,7 @@
   },
   "peerDependencies": {
     "@paperclipai/plugin-sdk": "*",
-    "@paperclipai/shared": "*"
+    "@paperclipai/shared": "^2026.513.0"
   },
   "devDependencies": {
     "@paperclipai/plugin-sdk": "^2026.513.0",
@@ -32,5 +32,8 @@
     "type": "git",
     "url": "git+https://github.com/mvanhorn/paperclip-plugin-telegram.git"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "@paperclipai/shared": "2026.513.0"
+  }
 }
